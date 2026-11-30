@@ -13,7 +13,7 @@
 
     let W = 0, H = 0, dpr = 1, mobile = false;
     let nodes = [], shapes = [], stars = [];
-    let cor = { line: '88,45,26', node: '190,106,69', star: '190,106,69' };
+    let cor = { line: '20,27,61', node: '157,78,221', star: '155,34,66' };
     const mouse = { x: -9999, y: -9999, on: false };
 
     const rand = (a, b) => a + Math.random() * (b - a);

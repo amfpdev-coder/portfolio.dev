@@ -10,7 +10,7 @@ function applyTheme(theme, save) {
     const dark = theme === 'dark';
     themeBtn.setAttribute('aria-pressed', String(dark));
     themeBtn.setAttribute('aria-label', dark ? 'Mudar para o tema claro' : 'Mudar para o tema escuro');
-    if (themeMeta) themeMeta.setAttribute('content', dark ? '#1b1c1e' : '#f5eee6');
+    if (themeMeta) themeMeta.setAttribute('content', dark ? '#0B0B12' : '#FFFFFF');
     if (save) {
         try { localStorage.setItem('tema', theme); } catch (e) { /* sem armazenamento */ }
     }
